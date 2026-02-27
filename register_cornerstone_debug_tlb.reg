@@ -1,0 +1,29 @@
+Windows Registry Editor Version 5.00
+
+; Registra el TypeLib de Cornerstone Debug (version 1.1) para que
+; IDispatchImpl::GetIDsOfNames funcione desde Ruby (WIN32OLE).
+;
+; REQUIERE: ejecutar como Administrador (doble clic o reg import /admin)
+;
+; TypeLib GUID : {77E49E57-976B-11CF-8CCB-00A0245B09EB}
+; Version Debug: 1.1  (ICAD_MAJOR_TLB_VERSION=1, ICAD_MINOR_TLB_VERSION=1)
+; Archivo TLB  : C:\SST\Simpson_Update\IntelliCAD\Source\Build\VC.v143\Pro.Debug64\Icad.tlb
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\TypeLib\{77E49E57-976B-11CF-8CCB-00A0245B09EB}\1.1]
+@="IntelliCAD 14.x Type Library (Debug 1.1)"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\TypeLib\{77E49E57-976B-11CF-8CCB-00A0245B09EB}\1.1\0]
+@=""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\TypeLib\{77E49E57-976B-11CF-8CCB-00A0245B09EB}\1.1\0\win64]
+@="C:\\SST\\Simpson_Update\\IntelliCAD\\Source\\Build\\VC.v143\\Pro.Debug64\\Icad.tlb"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\TypeLib\{77E49E57-976B-11CF-8CCB-00A0245B09EB}\1.1\HELPDIR]
+@="C:\\SST\\Simpson_Update\\IntelliCAD\\Source\\Build\\VC.v143\\Pro.Debug64"
+
+; Tambien registrar version 1.2 correctamente (la instalacion CMS solo puso HELPDIR)
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\TypeLib\{77E49E57-976B-11CF-8CCB-00A0245B09EB}\1.2\0]
+@=""
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Classes\TypeLib\{77E49E57-976B-11CF-8CCB-00A0245B09EB}\1.2\0\win64]
+@="C:\\SST\\Simpson_Update\\IntelliCAD\\Source\\Build\\VC.v143\\Pro.Debug64\\Icad.tlb"
