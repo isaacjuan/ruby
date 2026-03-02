@@ -89,7 +89,7 @@ ruby icad_menu_gui.rb   # Cornerstone
 
 Since the original project uses Windows COM automation, we've created Linux-compatible alternatives using FreeCAD's Python API.
 
-### FreeCAD Python Scripts
+### FreeCAD Python Scripts (`python_freecad/`)
 
 | File | Description |
 |------|-------------|
@@ -98,12 +98,14 @@ Since the original project uses Windows COM automation, we've created Linux-comp
 | `freecad_test.py` | Test script demonstrating all functions |
 | `freecad_interactive.py` | Interactive console functions |
 | `create_tetrahedron.sh` | Bash wrapper for direct FreeCAD execution |
+| `openscad_tetrahedron.py` | OpenSCAD alternative using solidpython |
+| `linux_cad_gui.py` | PyQt5 GUI for Linux CAD operations |
 
 ### Available Functions
 
 ```python
 # Load macros in FreeCAD console
-exec(open('freecad_macros.py').read())
+exec(open('python_freecad/freecad_macros.py').read())
 
 # Create solids
 tetra = create_tetrahedron(edge=10, position=(0,0,0))
@@ -130,20 +132,20 @@ demo_solidos()
    ```
 
 2. **Load macros automatically:**
-   - Copy `freecad_macros.py` to `~/.local/share/FreeCAD/Macro/`
-   - Or execute `exec(open('freecad_init.py').read())` in FreeCAD console
+   - Copy `python_freecad/freecad_macros.py` to `~/.local/share/FreeCAD/Macro/`
+   - Or execute `exec(open('python_freecad/freecad_init.py').read())` in FreeCAD console
 
 3. **Run tests:**
    ```bash
    # From FreeCAD console
-   exec(open('freecad_test.py').read())
+   exec(open('python_freecad/freecad_test.py').read())
 
    # Or from terminal
-   freecad -c "exec(open('freecad_test.py').read())"
+   freecad -c "exec(open('python_freecad/freecad_test.py').read())"
    ```
 
 ### Other Linux Alternatives
 
-- **OpenSCAD + solidpython:** `openscad_tetrahedron.py`
+- **OpenSCAD + solidpython:** `python_freecad/openscad_tetrahedron.py`
 - **Wine + Windows:** `wine_adapter.rb` (for original AutoCAD)
-- **PyQt5 GUI:** `linux_cad_gui.py` (in development)
+- **PyQt5 GUI:** `python_freecad/linux_cad_gui.py` (in development)
