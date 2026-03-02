@@ -29,7 +29,7 @@ def test_macros():
 
     try:
         # Verificar que el archivo existe
-        macro_path = os.path.join(current_dir, 'freecad_macros.py')
+        macro_path = os.path.join(current_dir, 'python_freecad', 'freecad_macros.py')
         print(f"📁 Buscando macros en: {macro_path}")
         if not os.path.exists(macro_path):
             raise FileNotFoundError(f"No se encontró {macro_path}")
